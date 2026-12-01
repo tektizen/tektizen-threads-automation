@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T04:55:16Z",
+  "updated_at": "2026-12-01T12:48:31Z",
   "agents": {
     "trend_researcher": {
-      "executions": 29,
+      "executions": 30,
       "successes": 0,
-      "failures": 29,
+      "failures": 30,
       "total_tokens": 0,
-      "last_execution_at": "2026-11-30T04:55:16Z",
+      "last_execution_at": "2026-12-01T12:48:31Z",
       "last_status": "failed",
       "last_error": "OpenRouter: OPENROUTER_API_KEY is not set"
     }
