@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T06:52:10Z",
+  "updated_at": "2026-12-12T12:49:21Z",
   "items": [
     {
       "id": "run_0mvxxag9jp7y5yfn0",
@@ -6793,6 +6793,127 @@
           "at": "2026-12-12T06:52:10Z",
           "level": "info",
           "message": "run finished with status success"
+        }
+      ]
+    },
+    {
+      "id": "run_0mxkevtwfg1yqll3t",
+      "workflow": "daily-content",
+      "github_run_id": "48976157246",
+      "github_run_url": "https://github.com/tektizen/tektizen-threads-automation/actions/runs/48976157246",
+      "trigger": "schedule",
+      "started_at": "2026-12-12T12:49:10Z",
+      "completed_at": "2026-12-12T12:49:21Z",
+      "duration_ms": 11393,
+      "status": "failed",
+      "ai_requests": 0,
+      "tokens": {
+        "prompt": 0,
+        "completion": 0,
+        "total": 0
+      },
+      "models": [],
+      "content_ids": [],
+      "errors": [
+        "trend_researcher: OpenRouter: OPENROUTER_API_KEY is not set",
+        "run aborted: AgentFailure: OpenRouter: OPENROUTER_API_KEY is not set"
+      ],
+      "warnings": [],
+      "log": [
+        {
+          "at": "2026-12-12T12:49:10Z",
+          "level": "info",
+          "message": "run run_0mxkevtwfg1yqll3t started (daily-content, trigger=schedule)"
+        },
+        {
+          "at": "2026-12-12T12:49:10Z",
+          "level": "info",
+          "message": "feed OpenAI News: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed Google AI Blog: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed Hugging Face Blog: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed GitHub Blog: 1 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed TechCrunch AI: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed The Verge AI: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed Ars Technica: 1 items"
+        },
+        {
+          "at": "2026-12-12T12:49:11Z",
+          "level": "info",
+          "message": "feed MIT Technology Review AI: 6 items"
+        },
+        {
+          "at": "2026-12-12T12:49:16Z",
+          "level": "info",
+          "message": "feed Amanz: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:17Z",
+          "level": "info",
+          "message": "feed SoyaCincau: 1 items"
+        },
+        {
+          "at": "2026-12-12T12:49:17Z",
+          "level": "info",
+          "message": "feed Lowyat.NET: 2 items"
+        },
+        {
+          "at": "2026-12-12T12:49:18Z",
+          "level": "info",
+          "message": "feed Google News — AI Malaysia: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:18Z",
+          "level": "info",
+          "message": "feed Google News — Kecerdasan Buatan: 8 items"
+        },
+        {
+          "at": "2026-12-12T12:49:19Z",
+          "level": "info",
+          "message": "Hacker News: 14 items"
+        },
+        {
+          "at": "2026-12-12T12:49:21Z",
+          "level": "info",
+          "message": "research: 89 fetched, 12 candidates, 4 with full text"
+        },
+        {
+          "at": "2026-12-12T12:49:21Z",
+          "level": "error",
+          "message": "trend_researcher: OpenRouter: OPENROUTER_API_KEY is not set"
+        },
+        {
+          "at": "2026-12-12T12:49:21Z",
+          "level": "error",
+          "message": "run aborted: AgentFailure: OpenRouter: OPENROUTER_API_KEY is not set"
+        },
+        {
+          "at": "2026-12-12T12:49:21Z",
+          "level": "info",
+          "message": "run finished with status failed"
         }
       ]
     }
