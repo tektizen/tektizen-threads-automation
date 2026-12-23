@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T03:54:44Z",
+  "updated_at": "2026-12-23T19:45:09Z",
   "items": [
     {
       "id": "run_0mvxxag9jp7y5yfn0",
@@ -8742,6 +8742,51 @@
           "at": "2026-12-23T03:54:44Z",
           "level": "info",
           "message": "run finished with status failed"
+        }
+      ]
+    },
+    {
+      "id": "run_0my0jl5y3m3mun8ml",
+      "workflow": "performance-analysis",
+      "github_run_id": "51422329439",
+      "github_run_url": "https://github.com/tektizen/tektizen-threads-automation/actions/runs/51422329439",
+      "trigger": "schedule",
+      "started_at": "2026-12-23T19:45:09Z",
+      "completed_at": "2026-12-23T19:45:09Z",
+      "duration_ms": 178,
+      "status": "success",
+      "ai_requests": 0,
+      "tokens": {
+        "prompt": 0,
+        "completion": 0,
+        "total": 0
+      },
+      "models": [],
+      "content_ids": [],
+      "errors": [],
+      "warnings": [
+        "ZERNIO_API_KEY not set; skipping metrics collection"
+      ],
+      "log": [
+        {
+          "at": "2026-12-23T19:45:09Z",
+          "level": "info",
+          "message": "run run_0my0jl5y3m3mun8ml started (performance-analysis, trigger=schedule)"
+        },
+        {
+          "at": "2026-12-23T19:45:09Z",
+          "level": "warning",
+          "message": "ZERNIO_API_KEY not set; skipping metrics collection"
+        },
+        {
+          "at": "2026-12-23T19:45:09Z",
+          "level": "info",
+          "message": "learning: no new feedback or metrics since last analysis; skipping AI call"
+        },
+        {
+          "at": "2026-12-23T19:45:09Z",
+          "level": "info",
+          "message": "run finished with status success"
         }
       ]
     }
